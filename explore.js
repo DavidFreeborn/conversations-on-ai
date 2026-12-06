@@ -414,11 +414,12 @@ function keywords() {
 }
 $("query").oninput = keywords;
 for (let [f, n] of [
-  ["sessions.csv", "Session measures"],
-  ["passages.csv", "Passage measures"],
-  ["tables/network_edges.csv", "Network connections"],
+  ["sessions.csv", "Session measures (CSV)"],
+  ["passages.csv", "Passage measures (CSV)"],
+  ["tables/network_edges.csv", "Network connections (CSV)"],
+  ["atlas-rebuild.zip", "Rebuild the atlas (ZIP)"],
 ]) {
-  let a = element("a", $("downloads"), "", n + " (CSV)");
+  let a = element("a", $("downloads"), "", n);
   a.href = f;
   a.download = f;
 }
