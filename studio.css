@@ -458,6 +458,15 @@ header .atlasHeader { display: grid; grid-template-columns: minmax(0,1fr) auto; 
 .atlasHeader h1 { margin-right: 12px; }
 .atlasMarks { display: flex; align-items: center; justify-content: flex-end; gap: 10px; }
 .atlasMarks a { display: inline-flex; }
+.atlasMarks .personalSite {
+  align-items: center;
+  min-height: 32px;
+  color: #245a5b;
+  font: 1rem/1.2 Georgia, serif;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
 .atlasMarks img { height: 38px; width: auto; display: block; mix-blend-mode: multiply; }
 .atlasMarks a:last-child img { height: 28px; }
 .atlasHeader #fullscreen { width: 32px; height: 32px; padding: 0; line-height: 0; color: #536668; border: 0; background: transparent; }
@@ -469,4 +478,9 @@ header .atlasHeader { display: grid; grid-template-columns: minmax(0,1fr) auto; 
   .atlasMarks { gap: 5px; }
   .atlasMarks img { height: 28px; }
   .atlasMarks a:last-child img { height: 21px; }
+}
+@media (max-width: 560px) {
+  header .atlasHeader { grid-template-columns: 1fr; }
+  .atlasHeader h1 { margin-bottom: 0; }
+  .atlasMarks { justify-self: end; }
 }
