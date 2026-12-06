@@ -14,7 +14,8 @@ body {
     sans-serif;
 }
 header,
-main {
+main,
+.atlasFooter {
   max-width: 1650px;
   margin: auto;
   padding: 0 clamp(15px, 3.4vw, 62px);
@@ -22,6 +23,14 @@ main {
 header {
   padding-top: 26px;
 }
+.atlasFooter p {
+  margin: 2rem 0 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #aab9bb;
+  color: #3d5055;
+  font-size: 0.875rem;
+}
+.atlasFooter a { color: #0a5858; }
 h1,
 h2,
 h3 {
