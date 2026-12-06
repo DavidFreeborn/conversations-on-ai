@@ -1,4 +1,4 @@
-# Conversations on AI
+# An AI Analysis of Conversations on AI
 
 An interactive atlas of eight events and fifteen podcast episodes about artificial intelligence. Compare the words, topics and sentiment across sessions, or follow one conversation from start to finish in the session profiles.
 
@@ -10,7 +10,7 @@ To use the atlas offline, download and extract the repository, then open `index.
 
 If you use the atlas, its figures or its data in your work, please cite it as follows.
 
-> Freeborn, David Peter Wallis (2026). *Conversations on AI* [interactive atlas]. <https://davidfreeborn.github.io/conversations-on-ai/>
+> Freeborn, David Peter Wallis (2026). *An AI Analysis of Conversations on AI* [interactive atlas]. <https://davidfreeborn.github.io/conversations-on-ai/>
 
 Questions about the atlas or its methods are welcome at [david.freeborn@nulondon.ac.uk](mailto:david.freeborn@nulondon.ac.uk).
 
