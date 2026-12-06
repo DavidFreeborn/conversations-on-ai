@@ -1,0 +1,93 @@
+network,source,neighbour,cosine
+semantic,E1 · Creativity,P10 · Data Strategy,0.9006918
+semantic,E1 · Creativity,P13 · Work in an AI World,0.89244664
+semantic,E2 · Education,E3 · Innovation,0.8695719
+semantic,E2 · Education,P13 · Work in an AI World,0.85495543
+semantic,E3 · Innovation,E8 · Technology,0.9191093
+semantic,E3 · Innovation,E7 · Future of Work,0.907503
+semantic,E4 · Shareholder Responsibility,E6 · Investment,0.96756804
+semantic,E4 · Shareholder Responsibility,P3 · AI Governance,0.87076426
+semantic,E5 · Health Sciences,P5 · Healthcare,0.86552936
+semantic,E5 · Health Sciences,P6 · Life Sciences,0.8489258
+semantic,E6 · Investment,E4 · Shareholder Responsibility,0.96756804
+semantic,E6 · Investment,P3 · AI Governance,0.8577749
+semantic,E7 · Future of Work,E3 · Innovation,0.907503
+semantic,E7 · Future of Work,E8 · Technology,0.9041045
+semantic,E8 · Technology,E3 · Innovation,0.9191093
+semantic,E8 · Technology,E7 · Future of Work,0.9041045
+semantic,P1 · Introduction,P2 · Future of Work,0.9084947
+semantic,P1 · Introduction,P12 · Future of Work,0.9061996
+semantic,P2 · Future of Work,P13 · Work in an AI World,0.95385385
+semantic,P2 · Future of Work,P12 · Future of Work,0.95145684
+semantic,P3 · AI Governance,P12 · Future of Work,0.87387925
+semantic,P3 · AI Governance,E4 · Shareholder Responsibility,0.87076426
+semantic,P4 · Poetry,P9 · Aesthetics,0.8440507
+semantic,P4 · Poetry,P10 · Data Strategy,0.8338775
+semantic,P5 · Healthcare,E5 · Health Sciences,0.86552936
+semantic,P5 · Healthcare,P6 · Life Sciences,0.79815215
+semantic,P6 · Life Sciences,P12 · Future of Work,0.9017033
+semantic,P6 · Life Sciences,P2 · Future of Work,0.8883486
+semantic,P7 · Anarchy or Abundance,P2 · Future of Work,0.91822183
+semantic,P7 · Anarchy or Abundance,P12 · Future of Work,0.91139954
+semantic,P8 · Human-AI Relationships,P1 · Introduction,0.8584963
+semantic,P8 · Human-AI Relationships,P12 · Future of Work,0.8567498
+semantic,P9 · Aesthetics,P4 · Poetry,0.8440507
+semantic,P9 · Aesthetics,E1 · Creativity,0.8410012
+semantic,P10 · Data Strategy,P12 · Future of Work,0.90179235
+semantic,P10 · Data Strategy,P2 · Future of Work,0.9017031
+semantic,P11 · Ethical Agentic AI,P12 · Future of Work,0.864647
+semantic,P11 · Ethical Agentic AI,P3 · AI Governance,0.8623855
+semantic,P12 · Future of Work,P2 · Future of Work,0.95145684
+semantic,P12 · Future of Work,P13 · Work in an AI World,0.94411886
+semantic,P13 · Work in an AI World,P2 · Future of Work,0.95385385
+semantic,P13 · Work in an AI World,P12 · Future of Work,0.94411886
+semantic,P14 · Defence,P3 · AI Governance,0.7915422
+semantic,P14 · Defence,P10 · Data Strategy,0.7399778
+semantic,P15 · Philosophy of AI,P9 · Aesthetics,0.81330943
+semantic,P15 · Philosophy of AI,P1 · Introduction,0.7757675
+topics,E1 · Creativity,E3 · Innovation,0.9851022020731328
+topics,E1 · Creativity,P12 · Future of Work,0.9330170481600985
+topics,E2 · Education,E8 · Technology,0.609095963984638
+topics,E2 · Education,E1 · Creativity,0.5483665574055383
+topics,E3 · Innovation,E1 · Creativity,0.9851022020731328
+topics,E3 · Innovation,P12 · Future of Work,0.9500160070314894
+topics,E4 · Shareholder Responsibility,E6 · Investment,0.9833594354183548
+topics,E4 · Shareholder Responsibility,P3 · AI Governance,0.889748995792845
+topics,E5 · Health Sciences,P5 · Healthcare,0.8742774381289078
+topics,E5 · Health Sciences,P6 · Life Sciences,0.838432463168848
+topics,E6 · Investment,E4 · Shareholder Responsibility,0.9833594354183548
+topics,E6 · Investment,P3 · AI Governance,0.9089104523488468
+topics,E7 · Future of Work,P7 · Anarchy or Abundance,0.98828737639013
+topics,E7 · Future of Work,P13 · Work in an AI World,0.9171123815321376
+topics,E8 · Technology,P8 · Human-AI Relationships,0.8771053845368126
+topics,E8 · Technology,P3 · AI Governance,0.8614931993298116
+topics,P1 · Introduction,P9 · Aesthetics,0.8558772367533298
+topics,P1 · Introduction,P4 · Poetry,0.7921008676319287
+topics,P2 · Future of Work,P12 · Future of Work,0.9370640360094672
+topics,P2 · Future of Work,P13 · Work in an AI World,0.9360728277904758
+topics,P3 · AI Governance,E6 · Investment,0.9089104523488468
+topics,P3 · AI Governance,E4 · Shareholder Responsibility,0.889748995792845
+topics,P4 · Poetry,P9 · Aesthetics,0.9720574038278268
+topics,P4 · Poetry,E1 · Creativity,0.8774165276726125
+topics,P5 · Healthcare,E5 · Health Sciences,0.8742774381289078
+topics,P5 · Healthcare,P8 · Human-AI Relationships,0.5997346660890291
+topics,P6 · Life Sciences,E5 · Health Sciences,0.838432463168848
+topics,P6 · Life Sciences,P8 · Human-AI Relationships,0.8322016996062185
+topics,P7 · Anarchy or Abundance,E7 · Future of Work,0.98828737639013
+topics,P7 · Anarchy or Abundance,P13 · Work in an AI World,0.9300371229939256
+topics,P8 · Human-AI Relationships,E1 · Creativity,0.9220303757492132
+topics,P8 · Human-AI Relationships,P12 · Future of Work,0.9139132443375172
+topics,P9 · Aesthetics,P4 · Poetry,0.9720574038278268
+topics,P9 · Aesthetics,P1 · Introduction,0.8558772367533298
+topics,P10 · Data Strategy,P4 · Poetry,0.8272210418247883
+topics,P10 · Data Strategy,P12 · Future of Work,0.825963599134443
+topics,P11 · Ethical Agentic AI,P14 · Defence,0.9129055489690194
+topics,P11 · Ethical Agentic AI,P1 · Introduction,0.7015203623825071
+topics,P12 · Future of Work,E3 · Innovation,0.9500160070314894
+topics,P12 · Future of Work,P2 · Future of Work,0.9370640360094672
+topics,P13 · Work in an AI World,P2 · Future of Work,0.9360728277904758
+topics,P13 · Work in an AI World,P7 · Anarchy or Abundance,0.9300371229939256
+topics,P14 · Defence,P11 · Ethical Agentic AI,0.9129055489690194
+topics,P14 · Defence,E4 · Shareholder Responsibility,0.5887731482528508
+topics,P15 · Philosophy of AI,P3 · AI Governance,0.5857846671740443
+topics,P15 · Philosophy of AI,P11 · Ethical Agentic AI,0.5482679107318226

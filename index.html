@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="noindex,nofollow" name="robots"/>
+<title>Conversations on AI</title>
+<link href="studio.css" rel="stylesheet"/>
+</head>
+<body>
+<header>
+<div class="heading atlasHeader"><h1>Conversations on AI</h1><div class="atlasMarks"><a href="https://conversationsonai.org/" target="_blank" rel="noopener"><img src="conversations-on-ai.png" alt="Conversations on AI"/></a><a href="https://cpl.sites.northeastern.edu/" target="_blank" rel="noopener"><img src="cpl-pixel.png" alt="Computational Philosophy Lab"/></a><button id="fullscreen" type="button" aria-label="Full screen" title="Full screen" hidden><svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"/></svg></button></div></div>
+<nav aria-label="Atlas sections">
+<a href="#clouds">Word clouds</a><a href="#keywords">Keyword search</a><a href="#landscape">Semantic landscape</a><a href="#network">Semantic networks</a><a href="#sessions">Session breakdowns</a><a href="#profiles">Session profiles</a><a href="#comparisons">Corpus comparisons</a><a href="#methods">Methodology</a>
+</nav>
+</header>
+<main>
+<section hidden="" id="clouds">
+<h2>Word clouds</h2>
+<div class="controls">
+<label>Cloud gallery
+            <select id="collection">
+<option value="overview">Session formats</option>
+<option value="sessions">All conversations</option>
+<option value="Event">Events</option>
+<option value="Podcast">Podcasts</option>
+<option value="topics">Topics</option>
+<option value="word">Single words by session</option>
+</select></label><label>Word size
+            <select id="wordSize">
+<option value="tfidf">TF–IDF</option>
+<option value="count">Frequency</option>
+</select></label>
+</div>
+<div id="gallery"></div><div hidden="" id="topWords"></div>
+</section>
+<section hidden="" id="keywords">
+<h2>Keyword search</h2>
+<div class="controls">
+<label>Keyword
+            <input autocomplete="off" id="query" spellcheck="false" type="search" value="work"/></label>
+</div>
+<p aria-live="polite" id="keywordSummary"></p>
+<div class="plot" id="keywordPlot"></div>
+</section>
+<section id="landscape">
+<div class="heading">
+<h2>Semantic landscape</h2>
+<div class="controls">
+<label>Sessions
+              <select id="landScope"></select></label><label>View
+              <select id="dimension">
+<option value="2">2D</option>
+<option value="3" selected>3D</option>
+</select></label><label>Colour by
+<select id="landColour"><option value="session">Session</option><option value="topic">Dominant topic</option><option value="raw">Sentiment valence</option><option value="normal">Normalised sentiment valence</option></select></label>
+<label id="spinLabel" hidden><input type="checkbox" id="spin" checked/> Auto-rotate</label>
+<label><input id="landLabels" type="checkbox"/> Map labels</label>
+<button aria-pressed="false" id="highlightEvent">
+              Highlight events</button><button aria-pressed="false" id="highlightPodcast">
+              Highlight podcasts
+            </button>
+</div>
+</div>
+<div class="instrument">
+<div class="stage">
+<svg aria-label="Semantic landscape. Use the legend to select sessions. Arrow keys pan. Plus and minus zoom." id="landSVG" tabindex="0"></svg>
+<div hidden="" id="three"></div>
+<details id="topicKey" hidden><summary>Dominant topics</summary><div></div></details>
+<div id="toneKey" class="toneKey" hidden><strong></strong><div class="ramp"></div><div class="ticks"></div></div>
+<div class="tools" id="landTools"></div>
+<div class="chooser" hidden="" id="chooser"></div>
+</div>
+<aside>
+<div class="legendTitle">
+              Conversations <button id="landClear">Clear</button>
+</div>
+<div id="landLegend"></div>
+</aside>
+</div>
+</section>
+<section hidden="" id="network">
+<div class="heading">
+<h2>Semantic networks</h2>
+<div class="controls">
+<label>Similarity
+              <select id="metric">
+<option value="semantic">Semantic</option>
+<option value="topics">Topic weights</option>
+<option value="lexical">Vocabulary</option>
+</select></label><label>Sessions
+              <select id="netScope"></select></label><label><input checked="" id="netLabels" type="checkbox"/> Node
+              labels</label>
+<label>Node size
+              <select id="central">
+<option value="">Uniform</option>
+<option value="degree">Number of connections</option>
+<option value="strength">Weighted connections</option>
+<option value="between">Betweenness</option>
+</select></label>
+</div>
+</div>
+<p>Thicker lines indicate stronger similarity within the selected measure.</p>
+<div class="instrument">
+<div class="stage">
+<svg aria-label="Session similarity network. Thicker lines show stronger similarity. Select sessions in the network or legend." id="netSVG" tabindex="0"></svg>
+<div class="tools" id="netTools"></div>
+</div>
+<aside>
+<div class="legendTitle">
+              Conversations <button id="netClear">Clear</button>
+</div>
+<div id="netLegend"></div>
+</aside>
+</div>
+<div aria-live="polite" class="readout" id="netDetail"></div>
+<div id="centralRank"></div>
+</section>
+<section hidden="" id="comparisons">
+<h2>Corpus comparisons</h2>
+<div class="controls">
+<label>Compare
+            <select id="compareMode">
+<option value="format">Events versus podcasts</option>
+<option value="matrix">Session similarity matrix</option>
+<option value="topicSentiment">Topic and sentiment</option>
+</select></label><label>Measure
+            <select id="measure"></select></label>
+</div>
+<div id="comparePlots"></div>
+</section>
+<section hidden="" id="sessions">
+<h2>Session breakdowns</h2>
+<div class="controls">
+<label>Measure
+            <select id="sessionMeasure">
+<option value="topic">Topic weights</option>
+<option value="tone">Sentiment valence</option>
+<option value="em">Emotion mix</option>
+</select></label><label>Sessions
+            <select id="breakScope">
+<option value="all">Events and podcasts</option>
+<option>Event</option>
+<option>Podcast</option>
+</select></label>
+</div>
+<div id="sessionPlots"></div>
+</section>
+<section hidden="" id="profiles">
+<h2>Session profiles</h2>
+<div class="controls">
+<label>Conversation
+            <select id="sessionA"></select></label><label>Compare with
+            <select id="sessionB"></select></label>
+</div>
+<div class="controls">
+<details id="pickEmotions">
+<summary>Choose emotions</summary>
+<div id="emotionChecks"></div>
+</details>
+</div>
+<div id="profilePlots"></div>
+<h3>Topic weights by conversation</h3>
+<div class="plot" id="pair"></div>
+<p id="pairNote"></p>
+</section>
+<section hidden="" id="methods">
+<h2>Methodology</h2>
+<div class="methodText">
+<h3>Corpus</h3>
+<p>The atlas covers eight events and fifteen podcast episodes, divided into 1,447 passages. The downloads contain numerical measures and session subjects.</p>
+<h3>Word clouds and keyword search</h3>
+<p>Counts group inflections and selected word families, including creativity and poetry. The clouds omit common words and conversational filler. TF–IDF gives more weight to words that occur in fewer sessions. Session TF–IDF vectors are normalised before they are summed by format. In the combined cloud, events and podcasts each contribute half the total weight.</p>
+<p>Topic clouds show the leading vocabulary weights in each fitted topic. Keyword search reports occurrences per 1,000 indexed words in each session.</p>
+<h3>Topics and similarity</h3>
+<p>Non-negative matrix factorisation represents each passage as a mixture of nine topics. Session charts average their weights. The landscape uses all-mpnet-base-v2 embeddings and independent two- and three-dimensional UMAP projections. Nearby points suggest related content. Distances can change between projections.</p>
+<p>Each network links a session to its two nearest neighbours under the selected measure. Either session can nominate a link. Thicker links indicate greater similarity. Degree counts connections, strength sums their weights, and betweenness measures how often a session lies on shortest paths.</p>
+<h3>Sentiment and emotion</h3>
+<p>VADER scores wording from −1 to +1, with polarity thresholds at −0.05 and +0.05. The normalised map centres its scale on the passage mean and places the endpoints two standard deviations from it. Topic correlations use one observation per passage.</p>
+<p>A RoBERTa classifier trained on GoEmotions scores 27 emotions and a neutral category. These scores describe patterns in wording. They cannot establish what a speaker felt. The emotion mix shows the relative shares of the selected scores.</p>
+<h3>Session profiles</h3>
+<p>Profiles divide recording time, or relative transcript position where timing is unavailable, into twelve intervals. A Gaussian window smooths each interval with its two neighbours on either side. Format comparisons give each session equal weight.</p>
+<h3>Download data</h3>
+<div id="downloads"></div></div>
+</section>
+
+</main>
+<script src="plotly.min.js"></script>
+<script src="data.js"></script>
+<script src="emotions.js"></script>
+<script src="space.js"></script>
+<script src="maps.js"></script>
+<script src="features.js"></script>
+
+<script src="clouds.js"></script>
+<script src="charts.js"></script>
+<script src="explore.js"></script>
+</body>
+</html>
