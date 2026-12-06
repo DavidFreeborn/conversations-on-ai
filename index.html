@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
-<meta content="noindex,nofollow" name="robots"/>
+<meta name="description" content="Explore vocabulary, topics and sentiment in eight events and fifteen podcast episodes about artificial intelligence."/>
 <title>Conversations on AI</title>
 <link href="studio.css" rel="stylesheet"/>
 </head>
@@ -18,6 +18,7 @@
 <main>
 <section hidden="" id="clouds">
 <h2>Word clouds</h2>
+<p>The clouds show which words recur across eight events and fifteen podcast episodes about artificial intelligence. Use the gallery to compare sessions, formats or topics.</p>
 <div class="controls">
 <label>Cloud gallery
             <select id="collection">
@@ -168,20 +169,22 @@
 <section hidden="" id="methods">
 <h2>Methodology</h2>
 <div class="methodText">
-<h3>Corpus</h3>
-<p>The atlas covers eight events and fifteen podcast episodes, divided into 1,447 passages. The downloads contain numerical measures and session subjects.</p>
+<h3>Conversations and coverage</h3>
+<p>The atlas covers 1,447 passages from eight events (E1–E8) and fifteen podcast episodes (P1–P15). Some event transcripts cover only part of the discussion. The figures describe the available material. The downloads contain no speaker labels or transcript text. Session subjects may be recognisable from public event listings.</p>
 <h3>Word clouds and keyword search</h3>
-<p>Counts group inflections and selected word families, including creativity and poetry. The clouds omit common words and conversational filler. TF–IDF gives more weight to words that occur in fewer sessions. Session TF–IDF vectors are normalised before they are summed by format. In the combined cloud, events and podcasts each contribute half the total weight.</p>
-<p>Topic clouds show the leading vocabulary weights in each fitted topic. Keyword search reports occurrences per 1,000 indexed words in each session.</p>
+<p>The index counts words from a reviewed vocabulary. It groups inflections such as “works” and “working” under “work”. A few related forms also share a label. For example, “creative”, “creatives” and “creativity” count towards “creativity”, while “create” has its own count. Keyword search reports occurrences per 1,000 indexed words in each session. A word with several meanings can contribute to the same count.</p>
+<p>Frequency clouds size words by count and omit common words and conversational filler. Term frequency–inverse document frequency (TF–IDF) gives more weight to words that are frequent in one session and rare across the others. Each session’s TF–IDF scores are scaled to unit length before they are added within a format. In the combined cloud, events and podcasts each contribute half the weight. Topic clouds show the model’s highest-weighted single words, with weights added for forms that share a label.</p>
 <h3>Topics and similarity</h3>
-<p>Non-negative matrix factorisation represents each passage as a mixture of nine topics. Session charts average their weights. The landscape uses all-mpnet-base-v2 embeddings and independent two- and three-dimensional UMAP projections. Nearby points suggest related content. Distances can change between projections.</p>
-<p>Each network links a session to its two nearest neighbours under the selected measure. Either session can nominate a link. Thicker links indicate greater similarity. Degree counts connections, strength sums their weights, and betweenness measures how often a session lies on shortest paths.</p>
+<p>Words and phrases that recur together help define nine topics. The model, a non-negative matrix factorisation, gives each passage a weight for each topic. The names summarise the leading terms and a representative passage. A session’s topic profile is the average of its passage weights.</p>
+<p>Each point on the map is a passage. A language model (all-mpnet-base-v2) represents its meaning as a list of numbers. A projection called UMAP places passages with similar representations near one another. The flat and three-dimensional maps are fitted separately. The network compares sessions using their full representations, vocabulary or topic weights.</p>
+<p>Each session nominates its two closest neighbours. A nomination in either direction creates a link, and thicker links indicate greater similarity. Degree counts a session’s links, strength sums their weights, and betweenness measures how often the session lies on a shortest path between two others.</p>
 <h3>Sentiment and emotion</h3>
-<p>VADER scores wording from −1 to +1, with polarity thresholds at −0.05 and +0.05. The normalised map centres its scale on the passage mean and places the endpoints two standard deviations from it. Topic correlations use one observation per passage.</p>
-<p>A RoBERTa classifier trained on GoEmotions scores 27 emotions and a neutral category. These scores describe patterns in wording. They cannot establish what a speaker felt. The emotion mix shows the relative shares of the selected scores.</p>
+<p>VADER, a rule-based sentiment measure, scores each sentence unit from −1 to +1. Scores below −0.05 count as negative and those above +0.05 as positive. The rest count as neutral. The normalised map centres its colour scale on the mean passage score across all sessions. Its endpoints lie two standard deviations below and above that mean. The topic and sentiment chart measures how each topic’s weight varies with the sentiment score across passages.</p>
+<p>A language model trained on labelled online comments (RoBERTa on GoEmotions) scores 27 emotion labels and a neutral category. The emotion mix shows each selected label’s share of their combined scores. These estimates describe wording. Inferring what an individual felt would require other evidence.</p>
 <h3>Session profiles</h3>
-<p>Profiles divide recording time, or relative transcript position where timing is unavailable, into twelve intervals. A Gaussian window smooths each interval with its two neighbours on either side. Format comparisons give each session equal weight.</p>
+<p>Each profile divides the available recording time into twelve intervals. Where timestamps are unavailable, the horizontal axis shows relative position in the transcript. Smoothing gives the most weight to the current interval and progressively less to the two on either side. The event and podcast comparisons give each session equal weight within its format.</p>
 <h3>Download data</h3>
+<p>The network table lists nominations in both directions when two sessions choose each other.</p>
 <div id="downloads"></div></div>
 </section>
 

@@ -1,5 +1,7 @@
 # Conversations on AI
 
-An interactive atlas of eight events and fifteen podcast episodes. Explore vocabulary, topics, semantic similarity and sentiment across conversations. The methodology tab describes the measures and provides CSV downloads.
+An interactive atlas of eight events and fifteen podcast episodes about artificial intelligence. Compare the words, topics and sentiment across sessions, or follow one conversation from start to finish in the session profiles.
 
-Open index.html in a browser. All charts and data are included.
+The methodology section explains the measures and links to three CSV tables covering sessions, passages and network connections. The tables contain numerical results and session subjects.
+
+To use the atlas offline, download and extract the repository, then open `index.html` in a browser.
