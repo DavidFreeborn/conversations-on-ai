@@ -23,25 +23,31 @@ main,
 header {
   padding-top: 26px;
 }
+.atlasFooter {
+  font-size: 0.875rem;
+  line-height: 1.45;
+  font-weight: 400;
+  color: #3d5055;
+}
 .atlasFooter p {
-  margin: 2rem 0 1rem;
+  margin: 2rem 0 0.4rem;
   padding-top: 0.75rem;
   border-top: 1px solid #aab9bb;
-  color: #3d5055;
-  font-size: 0.875rem;
+  font: inherit;
 }
-.atlasFooter a { color: #0a5858; text-underline-offset: 2px; }
-.atlasFooter p { margin-bottom: 0.4rem; }
+.atlasFooter a {
+  font: inherit;
+  color: #0a5858;
+  text-underline-offset: 2px;
+}
 .atlasFooterLinks {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
   gap: 0.25rem 0.85rem;
   padding-bottom: 1rem;
-  font-size: 0.75rem;
-  line-height: 1.5;
+  font: inherit;
 }
-.atlasFooterLinks a { font-size: inherit; font-weight: 400; }
 h1,
 h2,
 h3 {
