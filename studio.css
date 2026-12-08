@@ -465,23 +465,10 @@ a {
 
 header .atlasHeader { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; }
 .atlasHeader h1 { margin-right: 12px; }
-.atlasMarks { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 12px; max-width: 100%; }
-.atlasMarks .atlasMark {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 3px;
-  color: #245a5b;
-  font-size: 0.72rem;
-  line-height: 1.2;
-  text-align: center;
-  text-decoration: none;
-}
-.atlasMark span { text-decoration: underline; text-underline-offset: 2px; }
+.atlasMarks { display: flex; align-items: center; justify-content: flex-end; gap: 10px; max-width: 100%; }
+.atlasMarks .atlasMark { display: inline-flex; align-items: center; justify-content: center; }
 .atlasMark img { height: 38px; width: auto; display: block; object-fit: contain; mix-blend-mode: multiply; }
-.atlasMark--coa img { width: 214px; max-width: 100%; }
-.atlasMark--cpl { max-width: 116px; }
+.atlasMark--coa img { height: 44px; }
 .atlasMarks #fullscreen { flex-shrink: 0; }
 .atlasHeader #fullscreen { width: 32px; height: 32px; padding: 0; line-height: 0; color: #536668; border: 0; background: transparent; }
 .atlasHeader #fullscreen:is(:hover,:focus-visible) { background: #e7ece9; color: #243d40; }
@@ -490,9 +477,8 @@ header .atlasHeader { display: grid; grid-template-columns: minmax(0,1fr) auto; 
 @media (max-width: 790px) {
   .instrument:is(:fullscreen,.expandedPlot) { grid-template-rows: minmax(0,1fr) min(24vh,160px); }
   .atlasMarks { gap: 8px; }
-  .atlasMark img { height: 29px; }
-  .atlasMark--coa img { width: min(164px, 42vw); }
-  .atlasMark--cpl { max-width: 104px; }
+  .atlasMark img { height: 28px; }
+  .atlasMark--coa img { height: 32px; max-width: 56vw; }
 }
 @media (max-width: 560px) {
   header .atlasHeader { grid-template-columns: 1fr; }
