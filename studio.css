@@ -36,11 +36,12 @@ header {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 0.25rem 1rem;
+  gap: 0.25rem 0.85rem;
   padding-bottom: 1rem;
-  font-size: 0.875rem;
+  font-size: 0.75rem;
   line-height: 1.5;
 }
+.atlasFooterLinks a { font-size: inherit; font-weight: 400; }
 h1,
 h2,
 h3 {
