@@ -30,7 +30,17 @@ header {
   color: #3d5055;
   font-size: 0.875rem;
 }
-.atlasFooter a { color: #0a5858; }
+.atlasFooter a { color: #0a5858; text-underline-offset: 2px; }
+.atlasFooter p { margin-bottom: 0.4rem; }
+.atlasFooterLinks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+  padding-bottom: 1rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
 h1,
 h2,
 h3 {
@@ -464,9 +474,15 @@ a {
 
 
 header .atlasHeader { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; }
-.atlasHeader h1 { margin-right: 12px; }
+.atlasTitle { min-width: 0; }
+.atlasHeader h1 { margin: 0 12px 5px 0; }
+.atlasByline { margin: 0 0 5px; color: #536668; font-size: 1rem; }
+.atlasByline a { color: #245a5b; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.atlasByline a:hover { color: #087976; }
 .atlasMarks { display: flex; align-items: center; justify-content: flex-end; gap: 10px; max-width: 100%; }
-.atlasMarks .atlasMark { display: inline-flex; align-items: center; justify-content: center; }
+.atlasMarks .atlasMark { display: inline-flex; align-items: center; justify-content: center; border-radius: 3px; }
+.atlasMarks .atlasMark:hover { box-shadow: 0 2px 0 #729b99; }
+.atlasMarks .atlasMark:focus-visible { outline: 2px solid #087976; outline-offset: 4px; }
 .atlasMark img { height: 38px; width: auto; display: block; object-fit: contain; mix-blend-mode: multiply; }
 .atlasMark--coa img { height: 44px; }
 .atlasMarks #fullscreen { flex-shrink: 0; }
@@ -482,6 +498,7 @@ header .atlasHeader { display: grid; grid-template-columns: minmax(0,1fr) auto; 
 }
 @media (max-width: 560px) {
   header .atlasHeader { grid-template-columns: 1fr; }
-  .atlasHeader h1 { margin-bottom: 0; }
+  .atlasHeader h1 { margin-bottom: 5px; }
+  .atlasByline { margin-bottom: 8px; }
   .atlasMarks { justify-self: end; }
 }
